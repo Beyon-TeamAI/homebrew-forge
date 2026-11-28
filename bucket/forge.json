@@ -1,0 +1,15 @@
+{
+    "version": "0.3.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Beyon-TeamAI/homebrew-forge/releases/download/v0.3.1/madhoob_0.3.1_windows_amd64.zip",
+            "bin": [
+                "madhoob.exe"
+            ],
+            "hash": "ef588977d12ba8ce0c40d0f5ae7a246ca1be1ffe17b7861601e4dc1eb546fa26"
+        }
+    },
+    "homepage": "https://github.com/Beyon-TeamAI/homebrew-forge",
+    "license": "Proprietary",
+    "description": "Madhoob CLI - AI agent teams that build, test and deploy software"
+}
