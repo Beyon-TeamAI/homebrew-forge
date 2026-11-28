@@ -1,12 +1,12 @@
 {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Beyon-TeamAI/homebrew-forge/releases/download/v0.3.1/madhoob_0.3.1_windows_amd64.zip",
+            "url": "https://github.com/Beyon-TeamAI/homebrew-forge/releases/download/v0.3.2/madhoob_0.3.2_windows_amd64.zip",
             "bin": [
                 "madhoob.exe"
             ],
-            "hash": "ef588977d12ba8ce0c40d0f5ae7a246ca1be1ffe17b7861601e4dc1eb546fa26"
+            "hash": "429707ee163424c8eb5c9e6763ae5dcc78abebda9d77c807bcf6272e6e7b9462"
         }
     },
     "homepage": "https://github.com/Beyon-TeamAI/homebrew-forge",
